@@ -1,0 +1,6 @@
+{
+  "name": "USAA Online Banking - Demo Environment",
+  "description": "Professional full-stack online banking simulation with customer dashboard, transactions, live chat, and admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,349 @@
+{
+  "users": [
+    {
+      "id": "usr_danny",
+      "name": "Danny Vance",
+      "firstName": "Danny",
+      "lastName": "Vance",
+      "email": "dannybrightdanny@gmail.com",
+      "username": "dannyvance",
+      "role": "customer",
+      "status": "active",
+      "memberSince": "2018",
+      "phone": "(210) 555-0192",
+      "address": "9800 Fredericksburg Rd, San Antonio, TX 78288",
+      "securityLevel": "Enhanced 2FA Enabled",
+      "lastLogin": "2026-10-29T01:00:50.666Z"
+    },
+    {
+      "id": "usr_admin",
+      "name": "USAA Admin Supervisor",
+      "firstName": "Sarah",
+      "lastName": "Jenkins",
+      "email": "admin@usaa.demo",
+      "username": "usaa_admin",
+      "role": "admin",
+      "status": "active",
+      "memberSince": "2015",
+      "phone": "(210) 555-8821",
+      "address": "USAA Federal Savings Bank HQ, San Antonio, TX",
+      "securityLevel": "Administrator Tier 3",
+      "lastLogin": "2026-10-29T01:00:50.666Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_1234",
+      "userId": "usr_danny",
+      "name": "USAA Checking",
+      "accountNumber": "•••• 1234",
+      "fullAccountNumber": "2109841234",
+      "routingNumber": "314074269",
+      "type": "checking",
+      "balance": 2767.77,
+      "availableBalance": 2767.77,
+      "balanceLabel": "Available balance",
+      "icon": "checking",
+      "status": "open",
+      "interestRate": "0.05%"
+    },
+    {
+      "id": "acc_5678",
+      "userId": "usr_danny",
+      "name": "USAA Savings",
+      "accountNumber": "•••• 5678",
+      "fullAccountNumber": "2109845678",
+      "routingNumber": "314074269",
+      "type": "savings",
+      "balance": 6420.15,
+      "availableBalance": 6420.15,
+      "balanceLabel": "Available balance",
+      "icon": "savings",
+      "status": "open",
+      "interestRate": "4.25% APY"
+    },
+    {
+      "id": "acc_9010",
+      "userId": "usr_danny",
+      "name": "USAA Visa Signature® Card",
+      "accountNumber": "•••• 9010",
+      "fullAccountNumber": "4128009812349010",
+      "type": "credit",
+      "balance": 1238.76,
+      "creditLimit": 15000,
+      "balanceLabel": "Current balance",
+      "icon": "credit",
+      "status": "open",
+      "locked": false,
+      "rewardsPoints": 18450,
+      "dueDate": "Nov 15, 2026",
+      "minimumPayment": 35
+    },
+    {
+      "id": "acc_3456",
+      "userId": "usr_danny",
+      "name": "USAA Auto Loan",
+      "accountNumber": "•••• 3456",
+      "fullAccountNumber": "7729013456",
+      "type": "loan",
+      "balance": 12687.32,
+      "originalAmount": 25000,
+      "balanceLabel": "Current balance",
+      "icon": "loan",
+      "status": "open",
+      "interestRate": "4.89% APR",
+      "monthlyPayment": 428.15,
+      "nextDueDate": "Nov 20, 2026"
+    },
+    {
+      "id": "acc_1794023144204",
+      "userId": "usr_danny",
+      "name": "Wells Fargo Premier Checking",
+      "accountNumber": "•••• 9941",
+      "fullAccountNumber": "9820149941",
+      "routingNumber": "12100024",
+      "type": "checking",
+      "balance": 3400,
+      "availableBalance": 3400,
+      "balanceLabel": "Available balance",
+      "icon": "checking",
+      "status": "open"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_1794020653387_deb",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Nov 7, 2026",
+      "rawDate": "2026-11-07T03:04:13.387Z",
+      "description": "Transfer to Chase Bank (•••• 3210) - Amanda Roberts",
+      "category": "Transfer",
+      "amount": -75.5,
+      "type": "debit",
+      "status": "completed",
+      "merchant": "Chase Bank Wire/ACH",
+      "reference": "TRF-DEMO-908877"
+    },
+    {
+      "id": "tx_1",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Oct 24, 2026",
+      "rawDate": "2026-10-24T09:00:00Z",
+      "description": "Direct Deposit - Payroll",
+      "category": "Income",
+      "amount": 2350,
+      "type": "credit",
+      "status": "completed",
+      "merchant": "USAA Employer Payroll Direct",
+      "reference": "ACH-DIR-9920141"
+    },
+    {
+      "id": "tx_2",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Oct 23, 2026",
+      "rawDate": "2026-10-23T14:32:00Z",
+      "description": "Walmart",
+      "category": "Shopping",
+      "amount": -86.42,
+      "type": "debit",
+      "status": "completed",
+      "merchant": "Walmart Supercenter #3421",
+      "reference": "POS-DEB-4410291"
+    },
+    {
+      "id": "tx_3",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Oct 22, 2026",
+      "rawDate": "2026-10-22T18:15:00Z",
+      "description": "Shell",
+      "category": "Auto",
+      "amount": -52.17,
+      "type": "debit",
+      "status": "completed",
+      "merchant": "Shell Oil Express San Antonio",
+      "reference": "POS-DEB-7718290"
+    },
+    {
+      "id": "tx_4",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Oct 20, 2026",
+      "rawDate": "2026-10-20T11:00:00Z",
+      "description": "USAA Credit Card Payment",
+      "category": "Bill Payment",
+      "amount": -500,
+      "type": "debit",
+      "status": "completed",
+      "merchant": "USAA Credit Card Services",
+      "reference": "PMT-INT-1109482"
+    },
+    {
+      "id": "tx_5",
+      "userId": "usr_danny",
+      "accountId": "acc_1234",
+      "date": "Oct 18, 2026",
+      "rawDate": "2026-10-18T10:14:00Z",
+      "description": "Transfer to Savings",
+      "category": "Transfer",
+      "amount": -200,
+      "type": "debit",
+      "status": "completed",
+      "merchant": "USAA Internal Transfer",
+      "reference": "TRF-INT-3382910"
+    },
+    {
+      "id": "tx_6",
+      "userId": "usr_danny",
+      "accountId": "acc_5678",
+      "date": "Oct 18, 2026",
+      "rawDate": "2026-10-18T10:14:00Z",
+      "description": "Transfer from Checking",
+      "category": "Transfer",
+      "amount": 200,
+      "type": "credit",
+      "status": "completed",
+      "merchant": "USAA Internal Transfer",
+      "reference": "TRF-INT-3382910"
+    },
+    {
+      "id": "tx_7",
+      "userId": "usr_danny",
+      "accountId": "acc_9010",
+      "date": "Oct 20, 2026",
+      "rawDate": "2026-10-20T11:00:00Z",
+      "description": "Payment Thank You - AutoPay",
+      "category": "Payment",
+      "amount": -500,
+      "type": "credit",
+      "status": "completed",
+      "merchant": "USAA Online Payment",
+      "reference": "PMT-INT-1109482"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1796958957719",
+      "userId": "usr_danny",
+      "title": "Transfer Verification Code Sent",
+      "message": "A 6-digit security code was sent to dannybrightdanny@gmail.com to authorize your $10.00 transfer to USAA Savings.",
+      "date": "Dec 11, 2026",
+      "read": false,
+      "type": "security"
+    },
+    {
+      "id": "notif_1",
+      "userId": "usr_danny",
+      "title": "Direct Deposit Available",
+      "message": "Your payroll direct deposit of $2,350.00 is now posted to USAA Checking (•••• 1234).",
+      "date": "Oct 24, 2026",
+      "read": false,
+      "type": "success"
+    },
+    {
+      "id": "notif_2",
+      "userId": "usr_danny",
+      "title": "Credit Card Statement Ready",
+      "message": "Your USAA Visa Signature® Card eStatement for October is now available for review.",
+      "date": "Oct 21, 2026",
+      "read": false,
+      "type": "info"
+    },
+    {
+      "id": "notif_3",
+      "userId": "usr_danny",
+      "title": "Security Verification Complete",
+      "message": "New sign-in authorized from San Antonio, TX on Chrome browser.",
+      "date": "Oct 19, 2026",
+      "read": true,
+      "type": "security"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "sender": "agent",
+      "senderName": "USAA Virtual Assistant",
+      "text": "Hello Danny! Welcome to USAA Member Support. How can we assist you with your accounts or simulated banking transactions today?",
+      "timestamp": "10:00 AM",
+      "isAgent": true
+    },
+    {
+      "id": "msg_1794019614107",
+      "sender": "user",
+      "senderName": "Danny Vance",
+      "text": "Help, I have an emergency stolen card situation!",
+      "timestamp": "2:46 AM",
+      "isAgent": false
+    },
+    {
+      "id": "msg_1794019614626",
+      "sender": "agent",
+      "senderName": "USAA Virtual Assistant",
+      "text": "🚨 USAA Emergency Support Alert: We have flagged this as an urgent customer request. If your card is lost, stolen, or compromised, please lock your card immediately in the 'Manage Cards' section. An emergency fraud specialist has been notified.",
+      "timestamp": "2:46 AM",
+      "isAgent": true
+    },
+    {
+      "id": "msg_1794019622614",
+      "sender": "agent",
+      "senderName": "USAA Representative",
+      "text": "Understood, fraud protection is locked.",
+      "timestamp": "2:47 AM",
+      "isAgent": true
+    },
+    {
+      "id": "msg_1794020050513",
+      "sender": "agent",
+      "senderName": "USAA Admin Supervisor (Sarah Jenkins)",
+      "text": "Admin reply to customer inquiry: We have investigated the issue.",
+      "timestamp": "2:54 AM",
+      "isAgent": true
+    },
+    {
+      "id": "msg_1794020059983",
+      "sender": "user",
+      "senderName": "Danny Vance",
+      "text": "What is my routing number?",
+      "timestamp": "2:54 AM",
+      "isAgent": false
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_1796958957739",
+      "timestamp": "2026-12-11T03:15:57.739Z",
+      "actor": "Customer (•••• 1234)",
+      "action": "TRANSFER_OTP_ISSUED",
+      "details": "Issued 6-digit email verification code to da******@gmail.com (simulated) for $10.00 transfer.",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "log_1794023144204",
+      "timestamp": "2026-11-07T03:45:44.204Z",
+      "actor": "Admin Supervisor",
+      "action": "ADMIN_CREATE_ACCOUNT",
+      "details": "Created new simulated account: Wells Fargo Premier Checking (•••• 9941) with balance $3400.00.",
+      "ip": "10.0.4.12"
+    },
+    {
+      "id": "log_1794020653388",
+      "timestamp": "2026-11-07T03:04:13.388Z",
+      "actor": "Danny Vance (•••• 1234)",
+      "action": "SIMULATED_TRANSFER",
+      "details": "Transferred $75.50 from USAA Checking. Ref: TRF-DEMO-908877",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "log_1",
+      "timestamp": "2026-10-29T01:00:50.666Z",
+      "actor": "System Admin (Sarah Jenkins)",
+      "action": "INITIALIZE_SIMULATION",
+      "details": "Demo environment initialized with sample accounts and secure sandbox controls.",
+      "ip": "10.0.4.12"
+    }
+  ]
+}
